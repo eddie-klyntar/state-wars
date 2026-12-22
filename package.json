@@ -1,0 +1,17 @@
+{
+  "name": "state-wars",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "packageManager": "npm@10.9.2",
+  "engines": { "node": ">=20" },
+  "description": "State Wars — India's live state-vs-state knowledge arena",
+  "scripts": {
+    "dev": "wrangler dev",
+    "deploy": "wrangler deploy",
+    "check": "node --check src/worker.js && node --check src/arena.js && node --check src/questions.js && node --check public/app.js",
+    "test": "node --test",
+    "verify": "npm test && npm run check"
+  },
+  "devDependencies": { "wrangler": "4.102.0" }
+}
