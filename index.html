@@ -1,0 +1,184 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="theme-color" content="#eee9de" />
+  <meta name="description" content="State Wars — India's live state-vs-state knowledge arena. Five questions. Eight seconds each. Represent your state." />
+  <meta property="og:title" content="STATE WARS — India's Knowledge Arena" />
+  <meta property="og:description" content="Pick your state. Find a rival. Five questions, eight seconds each." />
+  <meta property="og:type" content="website" />
+  <meta property="og:image" content="/social-card.png" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="STATE WARS — India's Knowledge Arena" />
+  <meta name="twitter:description" content="Pick your state. Find a rival. Five questions, eight seconds each." />
+  <meta name="twitter:image" content="/social-card.png" />
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+  <title>STATE WARS — India's Knowledge Arena</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Archivo+Black&family=DM+Sans:wght@400;500;600;700;800&family=IBM+Plex+Mono:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="/styles.css" />
+</head>
+<body>
+  <div class="paper-grain" aria-hidden="true"></div>
+  <div class="site-shell">
+    <header class="topbar">
+      <a class="brand" href="#top" aria-label="State Wars home">
+        <span class="brand-mark"><span></span><span></span><span></span></span>
+        <span class="brand-name">STATE<span>/</span>WARS</span>
+      </a>
+      <div class="topbar-center"><span class="live-dot"></span><span>THE INDIAN KNOWLEDGE ARENA</span><span class="topbar-divider">/</span><span>SEASON 01</span></div>
+      <nav class="topnav" aria-label="Main navigation">
+        <button class="nav-link active" data-scroll="play">PLAY</button>
+        <button class="nav-link" data-scroll="rankings">RANKINGS</button>
+        <button class="nav-link" data-scroll="field-notes">FIELD NOTES</button>
+      </nav>
+      <button class="mobile-menu" id="mobileMenu" aria-label="Open menu"><span></span><span></span></button>
+    </header>
+
+    <main id="top">
+      <section class="hero-section" aria-labelledby="hero-title">
+        <div class="hero-copy">
+          <div class="eyebrow"><span class="eyebrow-line"></span> 28 STATES · 8 UNION TERRITORIES · ONE ARENA</div>
+          <h1 id="hero-title">YOUR STATE.<br /><em>YOUR</em> PEOPLE.<br />YOUR NEXT <span class="outlined-word">WIN.</span></h1>
+          <p class="hero-deck">A fast, friendly knowledge duel across India. Five questions. Eight seconds each. Put your state's name on the board.</p>
+          <div class="hero-actions">
+            <button class="button button-primary" data-scroll="play">ENTER THE ARENA <span class="button-arrow">↗</span></button>
+            <button class="button button-text" data-scroll="rankings">SEE THE TABLE <span>↓</span></button>
+          </div>
+          <div class="hero-footnote"><span class="tiny-star">✳</span> NO POLITICAL FLAGS. NO HOME ADVANTAGE. JUST KNOWLEDGE.</div>
+        </div>
+        <div class="hero-art" aria-label="Illustrated State Wars match poster">
+          <div class="art-topline"><span>SW / 001</span><span>INDIA · 2026</span></div>
+          <div class="art-orbit orbit-one"></div><div class="art-orbit orbit-two"></div>
+          <div class="art-sun"></div>
+          <div class="art-crosshair cross-a"></div><div class="art-crosshair cross-b"></div>
+          <div class="art-vertical">KNOW YOUR COUNTRY</div>
+          <div class="art-center">
+            <span class="art-kicker">THE NEXT DUEL STARTS HERE</span>
+            <div class="art-number">05<span>×</span></div>
+            <div class="art-word">ROUNDS</div>
+            <div class="art-rule"></div>
+            <div class="art-bottom-stats"><div><b>08</b><span>SECONDS</span></div><div><b>02</b><span>PLAYERS</span></div><div><b>01</b><span>WINNER</span></div></div>
+          </div>
+          <div class="art-stamp">PICK<br />YOUR<br />SIDE <span>✳</span></div>
+          <div class="art-bottomline"><span>KNOWLEDGE IS THE HOME GROUND</span><span>SW—01</span></div>
+        </div>
+      </section>
+
+      <div class="ticker" aria-label="Game categories">
+        <div class="ticker-track"><span>GEOGRAPHY</span><b>✳</b><span>HISTORY</span><b>✳</b><span>CULTURE</span><b>✳</b><span>SCIENCE</span><b>✳</b><span>GENERAL KNOWLEDGE</span><b>✳</b><span>GEOGRAPHY</span><b>✳</b><span>HISTORY</span><b>✳</b><span>CULTURE</span><b>✳</b><span>SCIENCE</span><b>✳</b><span>GENERAL KNOWLEDGE</span><b>✳</b></div>
+      </div>
+
+      <section class="play-section section-pad" id="play">
+        <div class="section-heading">
+          <div><div class="eyebrow"><span class="eyebrow-line"></span> 01 / GET IN THE GAME</div><h2>CHOOSE YOUR<br /><span class="accent-underline">HOME GROUND.</span></h2></div>
+          <div class="section-aside"><span class="aside-number">01</span><p>Your state is your team. Pick the one you want to represent, set your player name and find a rival.</p></div>
+        </div>
+
+        <div class="play-layout">
+          <div class="setup-panel">
+            <div class="panel-topline"><span>PLAYER SETUP</span><span>REQUIRED <i>✳</i></span></div>
+            <label class="field-label" for="playerName">PLAYER NAME <span>UP TO 20 CHARACTERS</span></label>
+            <input id="playerName" class="text-input" type="text" maxlength="20" autocomplete="nickname" placeholder="e.g. The Quizzer" />
+            <div class="state-heading"><label class="field-label" for="stateSearch">SELECT YOUR STATE / UT</label><span id="stateCount" class="state-count">36 TEAMS</span></div>
+            <div class="state-search-wrap"><span class="search-icon">⌕</span><input id="stateSearch" class="state-search" type="search" placeholder="Find your state…" autocomplete="off" /><kbd>⌘ K</kbd></div>
+            <div class="state-grid" id="stateGrid" role="listbox" aria-label="Select a state or union territory"></div>
+            <div class="selection-foot"><span id="selectionStatus">NO TEAM SELECTED</span><span>28 STATES / 8 UTs</span></div>
+            <div class="play-divider"></div>
+            <div class="mode-heading"><div><span class="field-label">CHOOSE YOUR GAME</span><span class="mode-caption">Every ranked duel is live. No bots, no shortcuts.</span></div><span class="mode-index">02</span></div>
+            <div class="game-modes">
+              <button class="mode-card selected" data-mode="quick" aria-pressed="true"><span class="mode-icon">↗</span><span class="mode-title">QUICK MATCH</span><span class="mode-desc">Find a live rival from another state.</span><span class="mode-check">●</span></button>
+              <button class="mode-card" data-mode="private" aria-pressed="false"><span class="mode-icon">⌑</span><span class="mode-title">PRIVATE DUEL</span><span class="mode-desc">Create a room or enter a friend's code.</span><span class="mode-check">○</span></button>
+              <button class="mode-card" data-mode="practice" aria-pressed="false"><span class="mode-icon">✳</span><span class="mode-title">PRACTICE RUN</span><span class="mode-desc">Warm up with five unranked questions.</span><span class="mode-check">○</span></button>
+            </div>
+            <div class="private-controls" id="privateControls" hidden>
+              <button class="button button-secondary" id="createRoom">CREATE A ROOM <span>↗</span></button>
+              <div class="join-room"><input id="roomCode" class="text-input code-input" maxlength="6" placeholder="ROOM CODE" aria-label="Room code" /><button class="button button-dark" id="joinRoom">JOIN <span>→</span></button></div>
+              <p class="micro-copy">Room codes are temporary and work for one duel.</p>
+            </div>
+            <button class="button button-primary button-launch" id="launchGame" disabled>SELECT A STATE TO CONTINUE <span class="button-arrow">↗</span></button>
+            <p class="privacy-note"><span>◈</span> No account required. Your name and team stay on this device.</p>
+          </div>
+
+          <aside class="rules-column">
+            <div class="rules-card">
+              <div class="rules-card-top"><span>THE RULEBOOK</span><span>SW—01</span></div>
+              <div class="rule-number">05</div><div class="rule-label">QUESTIONS PER DUEL</div>
+              <div class="rule-stats"><div><b>08<span>s</span></b><small>PER QUESTION</small></div><div><b>4</b><small>ANSWER OPTIONS</small></div></div>
+              <div class="rule-divider"></div>
+              <div class="scoring-title">HOW SCORING WORKS <span>✳</span></div>
+              <div class="score-row"><span class="score-dot correct"></span><span>Correct answer</span><b>100 pts</b></div>
+              <div class="score-row"><span class="score-dot speed"></span><span>Speed bonus</span><b>+40 max</b></div>
+              <div class="score-row"><span class="score-dot miss"></span><span>Wrong / time out</span><b>0 pts</b></div>
+              <p class="rules-note">Faster correct answers earn a bigger bonus. Your points count toward your state's season total.</p>
+            </div>
+            <div class="category-stack">
+              <div class="category-stack-heading"><span>THE FIVE DISCIPLINES</span><span>01—05</span></div>
+              <div class="discipline"><span class="discipline-no">01</span><span class="discipline-name">Geography</span><span class="discipline-icon">⌖</span></div>
+              <div class="discipline"><span class="discipline-no">02</span><span class="discipline-name">History</span><span class="discipline-icon">◷</span></div>
+              <div class="discipline"><span class="discipline-no">03</span><span class="discipline-name">Culture</span><span class="discipline-icon">✳</span></div>
+              <div class="discipline"><span class="discipline-no">04</span><span class="discipline-name">Science</span><span class="discipline-icon">⌬</span></div>
+              <div class="discipline"><span class="discipline-no">05</span><span class="discipline-name">General knowledge</span><span class="discipline-icon">◎</span></div>
+            </div>
+          </aside>
+        </div>
+      </section>
+
+      <section class="rankings-section section-pad" id="rankings">
+        <div class="section-heading rankings-heading">
+          <div><div class="eyebrow"><span class="eyebrow-line"></span> 02 / THE SCOREBOARD</div><h2>THE STATE<br /><span class="accent-underline">OF PLAY.</span></h2></div>
+          <div class="section-aside"><span class="aside-number">02</span><p>Every completed ranked duel adds points to the board. No seeded scores. No made-up champions. Just the games played here.</p></div>
+        </div>
+        <div class="scoreboard-topline"><div class="scoreboard-live"><span class="live-dot"></span> LIVE SEASON TABLE</div><div class="scoreboard-updated" id="leaderboardUpdated">WAITING FOR THE FIRST RESULT</div></div>
+        <div class="scoreboard-grid">
+          <div class="state-leaderboard board-card">
+            <div class="board-card-head"><div><span class="board-kicker">THE TEAMS</span><h3>STATE RANKINGS</h3></div><span class="board-count" id="rankedStateCount">— / 36</span></div>
+            <div class="leaderboard-columns"><span>RANK / STATE</span><span>DUELS</span><span>POINTS</span></div>
+            <div id="stateLeaderboard" class="leaderboard-list"><div class="empty-board"><span class="empty-symbol">✳</span><b>THE BOARD IS OPEN.</b><p>Play the first duel and put a state on the table.</p></div></div>
+            <div class="board-foot"><span>RANKED BY TOTAL COMMUNITY POINTS</span><span>↗ SEASON 01</span></div>
+          </div>
+          <div class="side-scoreboards">
+            <div class="player-leaderboard board-card">
+              <div class="board-card-head"><div><span class="board-kicker">THE INDIVIDUALS</span><h3>TOP PLAYERS</h3></div><span class="tiny-label">TOP 10</span></div>
+              <div id="playerLeaderboard" class="player-list"><div class="empty-mini">No players on the board yet.</div></div>
+              <div class="board-foot"><span>POINTS EARNED IN RANKED DUELS</span></div>
+            </div>
+            <div class="recent-board board-card">
+              <div class="board-card-head"><div><span class="board-kicker">THE LATEST</span><h3>RECENT DUELS</h3></div><span class="tiny-label">LIVE FEED</span></div>
+              <div id="recentMatches" class="recent-list"><div class="empty-mini">The arena is quiet. For now.</div></div>
+            </div>
+          </div>
+        </div>
+        <div class="scoreboard-disclaimer"><span>✳</span><p>State totals reflect participation and points earned by players who chose to represent that state. They are game statistics, not a measure of a state's people, education or intelligence.</p></div>
+      </section>
+
+      <section class="field-notes-section section-pad" id="field-notes">
+        <div class="field-notes-header"><div><div class="eyebrow"><span class="eyebrow-line"></span> 03 / FIELD NOTES</div><h2>PLAY FAIR.<br /><span class="accent-underline">PLAY FAST.</span></h2></div><div class="field-note-index">THE SMALL PRINT<br />BUT IMPORTANT.</div></div>
+        <div class="field-notes-grid">
+          <article class="field-note"><span class="field-note-no">01</span><h3>One common question set.</h3><p>Both players receive the same five questions, in the same order, with the same eight-second clock. No state-specific advantage.</p></article>
+          <article class="field-note"><span class="field-note-no">02</span><h3>Speed matters. Accuracy first.</h3><p>A correct answer earns 100 points, plus up to 40 for speed. A wrong answer or a timeout earns zero.</p></article>
+          <article class="field-note"><span class="field-note-no">03</span><h3>People, not populations.</h3><p>Teams are self-selected and matches are anonymous. The table records game activity, not demographic or academic facts.</p></article>
+          <article class="field-note"><span class="field-note-no">04</span><h3>Built for a good rivalry.</h3><p>No political parties, personal attacks or bots. Challenge a friend, meet a rival, then run it back.</p></article>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <div class="footer-brand"><span class="brand-mark"><span></span><span></span><span></span></span><span class="brand-name">STATE<span>/</span>WARS</span></div>
+      <div class="footer-center">A LITTLE FRIENDLY COMPETITION, ACROSS A VERY BIG COUNTRY.</div>
+      <div class="footer-end"><span>BUILT FOR THE CURIOUS</span><span>SW—01 © 2026</span></div>
+    </footer>
+  </div>
+
+  <div class="overlay" id="gameOverlay" hidden>
+    <div class="game-shell" id="gameShell" role="dialog" aria-modal="true" aria-label="State Wars match">
+      <button class="overlay-close" id="closeGame" aria-label="Close game">×</button>
+      <div id="gameContent"></div>
+    </div>
+  </div>
+  <div class="toast-region" id="toastRegion" aria-live="polite" aria-atomic="true"></div>
+  <script type="module" src="/app.js"></script>
+</body>
+</html>
